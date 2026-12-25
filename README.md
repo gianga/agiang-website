@@ -31,5 +31,6 @@ before the forward, copy it into `index.html` and commit.
 ## Other files
 
 - `404.html` sends old addresses, such as `/teaching`, to the home page
+- `.nojekyll` tells GitHub to publish the files as they are
 - `icon.svg` is the browser tab icon, an original drawing like the one on the page
 - `nunito-sans.woff2` is the font, [Nunito Sans](https://fonts.google.com/specimen/Nunito+Sans), under the SIL Open Font License
